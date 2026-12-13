@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="page.title">Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo"><span data-i18n="nav.logo">Franklin Gallardo</span></a>
+
+        <ul class="nav-links">
+            <li>
+                <a href="#about" data-i18n="nav.about">About</a>
+            </li>
+            <li>
+                <a href="#experience" data-i18n="nav.experience">Experience</a>
+            </li>
+            <li>
+                <a href="#projects" data-i18n="nav.projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact" data-i18n="nav.contact">Contact</a>
+            </li>
+        </ul>
+
+        <i class="fa-solid fa-bars" id="menu-icon"></i>
+       
+        <button id="lang-toggle" class="lang-switch" type="button" aria-label="Switch language">
+            <span class="lang-thumb" aria-hidden="true"></span>
+            <span class="lang-option active" data-lang="en">EN</span>
+            <span class="lang-option" data-lang="es">ES</span>
+        </button>
+    </header>
+
+    <section id="about" class="about">
+        <div class="about-container">
+            <img src="image.jpg" alt="Franklin Gallardo" data-i18n-alt="about.imgAlt">
+
+            <div class="info-box">
+                <div class="text">
+                    <h3 data-i18n="about.greeting">Hi, I'm</h3>
+                    <h1 data-i18n="about.name">Franklin Gallardo</h1>
+                    <span data-i18n="about.role">Backend Developer &amp; Automations</span>
+
+                    <div class="btn-group">
+                        <a href="assets/Franklin.GallardoCV.pdf" download="Franklin.GallardoCV.pdf" class="btn" data-i18n="about.download">Download CV</a>
+                        <a href="#contact" class="btn" data-i18n="about.contact">Contact</a>
+                    </div>
+
+                    <div class="socials">
+                        <a href="https://github.com/Frankill-The-I" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/franklin-gallardo-2b0096138/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <h2 class="section-title" data-i18n="exp.title">Experience</h2>
+        <div class="experience-info">
+            <div class="grid">
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span data-i18n="exp.backend.title">Backend Development</span>
+                    <h3 data-i18n="exp.backend.time">1 Year</h3>
+                    <p data-i18n="exp.backend.desc">Building Python web apps (Flask, Flask-SQLAlchemy) with SQLite/MySQL, stateless in-memory processing, and offline-first tools using openpyxl and ReportLab.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-robot"></i>
+                    <span data-i18n="exp.auto.title">Automations</span>
+                    <h3 data-i18n="exp.auto.time">6 months</h3>
+                    <p data-i18n="exp.auto.desc">Automating Excel bulk data imports, data processing, report generation, and analytical pipelines with Python and pandas.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-computer"></i>
+                    <span data-i18n="exp.it.title">IT &amp; Tech Support</span>
+                    <h3 data-i18n="exp.it.time">3 Years</h3>
+                    <p data-i18n="exp.it.desc">On-site and remote technical support (including Help Desk and Geek Squad workflows), hardware/OS triage, network connectivity, and server tasks.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-phone-flip"></i>
+                    <span data-i18n="exp.cs.title">Customer Service &amp; Sales</span>
+                    <h3 data-i18n="exp.cs.time">6 Years</h3>
+                    <p data-i18n="exp.cs.desc">Bilingual customer support, data-driven sales, CRM pipeline tracking, and operations coordination (scheduling, Housecall Pro dispatch, and payroll support).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <h2 class="section-title" data-i18n="projects.title">Recent Projects</h2>
+
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="ProjectSucre.jpeg" alt="" data-i18n-alt="projects.p1.imgAlt">
+                <h3 data-i18n="projects.p1.title">Student & Guardian Manager (WIP)</h3>
+                <p data-i18n="projects.p1.desc">Offline-first Flask & SQLite app with pandas .xlsx bulk student imports, grade/section grouping, and guardian linking by ID.</p>
+
+                <div class="btn-group">
+                    
+                    <a href="https://github.com/Frankill-The-I/Proyecto_Sucre" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="projects.repo">Github Repo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="rollexampl.png" alt="" data-i18n-alt="projects.p2.imgAlt">
+                <h3 data-i18n="projects.p2.title">Rolls Star Bakery Storefront (WIP)</h3>
+                <p data-i18n="projects.p2.desc">Venezuelan bakery web storefront with live search/category filters, BCV rate conversion, add-ons, and a 3-step Pago Móvil checkout drawer.</p>
+
+                <div class="btn-group">
+                    
+                    <a href="https://github.com/Frankill-The-I/Rolls-Star.ve/tree/main" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="projects.repo">Github Repo</a>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="Creditreport.jpeg" alt="" data-i18n-alt="projects.p3.imgAlt">
+                <h3 data-i18n="projects.p3.title">Stateless Credit Report Comparator</h3>
+                <p data-i18n="projects.p3.desc">Privacy-first Flask app using pdfplumber and ReportLab to compare credit report PDFs in memory with zero PII storage and export an executive summary.</p>
+
+                <div class="btn-group">
+                    
+                    <a href="#" class="btn" data-i18n="projects.repo">Github Repo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <section class="contact" id="contact">
+        <form id="contact-form" class="input-box">
+            <h2 class="section-title" data-i18n="contact.title">Contact Me</h2>
+
+            <div class="input">
+                <input
+                    type="email"
+                    name="email"
+                    id="contact-email"
+                    required
+                    placeholder="Example@email.com"
+                    data-i18n-placeholder="contact.placeholder"
+                >
+                <i class="fa-solid fa-envelope"></i>
+            </div>
+
+            <div class="input input-textarea">
+                <textarea
+                    name="message"
+                    id="contact-message"
+                    rows="4"
+                    required
+                    placeholder="Write your message..."
+                    data-i18n-placeholder="contact.messagePlaceholder"
+                ></textarea>
+            </div>
+
+            <button type="submit" id="contact-submit-btn" class="btn" data-i18n="contact.submit">Submit</button>
+            <p id="contact-status" class="contact-status" role="status" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <ul>
+            <li>
+                <a href="#about" data-i18n="footer.about">About</a>
+            </li>
+            <li>
+                <a href="#experience" data-i18n="footer.experience">Experience</a>
+            </li>
+            <li>
+                <a href="#projects" data-i18n="footer.projects">Projects</a>
+            </li>
+            <li>
+                <a href="#contact" data-i18n="footer.contact">Contact</a>
+            </li>
+        </ul>
+        <p class="copyright" data-i18n="footer.copyright">© All Rights Reserved | Franklin Gallardo</p>
+    </footer>
+
+    <div id="img-lightbox" class="img-lightbox" aria-hidden="true">
+        <button type="button" class="img-lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+        <img src="" alt="" id="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
